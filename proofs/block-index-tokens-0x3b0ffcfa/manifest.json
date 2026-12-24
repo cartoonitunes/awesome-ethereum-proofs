@@ -1,0 +1,45 @@
+{
+ "name": "Block Height Index and Block Difficulty Index",
+ "targets": [
+  {
+   "address": "0xf224144eab9fc89011a97ba1d6f2dd481f91c274",
+   "deployed": "2017-02-19T22:31:12Z",
+   "block": 3214517,
+   "deployer": "0xdc783cf6f66d18a731f8efa3b45a5b0cb12243c8",
+   "deployTx": "0x00dbb601c397ebcebf1d4119ebc548c30e65a09d10cf1bb147f0b6ea2f576511",
+   "source": "BlockDifficultyIndex.sol",
+   "contract": "BlockDifficultyIndex",
+   "soljson": "soljson-v0.4.6+commit.2dabbdf0.js",
+   "optimize": true,
+   "ctorArgBytes": 0,
+   "sourceHashDiffers": false,
+   "soljsonSha256": "eef2854dffd1b108b68c3d6b3b9aeac642fa34ed6538401840f1b8c0a1fa4f6e",
+   "runtimeFile": "runtime_0xf224144e.txt",
+   "creationFile": "creation_0xf224144e.txt",
+   "runtimeBytes": 3001,
+   "creationBytes": 3576,
+   "runtimeSha256": "96c51407809b27ae97b44f84bfdec81fa7b17e033dcb2d0510afa8eb4c97a863",
+   "creationSha256": "2e792f335ecc3b78454994d57b0160949877459185415a442c476826eac74910"
+  },
+  {
+   "address": "0x3b0ffcfa06475d5623e6063d6ec0850026aec1ae",
+   "deployed": "2017-02-20T02:45:18Z",
+   "block": 3215581,
+   "deployer": "0xdc783cf6f66d18a731f8efa3b45a5b0cb12243c8",
+   "deployTx": "0x64c6616c484d950e0789cd3c1a2b054a7a290307b6904994859f8ffb2806b977",
+   "source": "BlockHeightIndex.sol",
+   "contract": "BlockHeightIndex",
+   "soljson": "soljson-v0.4.6+commit.2dabbdf0.js",
+   "optimize": true,
+   "ctorArgBytes": 0,
+   "sourceHashDiffers": false,
+   "soljsonSha256": "eef2854dffd1b108b68c3d6b3b9aeac642fa34ed6538401840f1b8c0a1fa4f6e",
+   "runtimeFile": "runtime_0x3b0ffcfa.txt",
+   "creationFile": "creation_0x3b0ffcfa.txt",
+   "runtimeBytes": 3001,
+   "creationBytes": 3576,
+   "runtimeSha256": "8b0ce3eca12adf768c73164c9cf84c1cb31f3fa7bd82dd2106c12e6559797dd5",
+   "creationSha256": "6f6cde2614f1db08e994e80e108451bdcaaa08809e937afcf5bd3bef2a080451"
+  }
+ ]
+}

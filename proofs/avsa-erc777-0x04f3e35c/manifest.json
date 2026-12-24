@@ -1,0 +1,25 @@
+{
+ "name": "avsa ERC777 test token",
+ "targets": [
+  {
+   "address": "0x04f3e35cba2bd70d2c37455c410e39826e7c8039",
+   "deployed": "2018-04-05T15:04:03Z",
+   "block": 5385661,
+   "deployer": "0xd1220a0cf47c7b9be7a2e6ba89f429762e7b9adb",
+   "deployTx": "0x7b58f648972d3a8a4d7c384fb9ab2b3747bd9e04f66bc508f5ecac1a93a62533",
+   "source": "ReferenceToken.sol",
+   "contract": "ReferenceToken",
+   "soljson": "soljson-v0.4.21+commit.dfe3193c.js",
+   "optimize": true,
+   "ctorArgBytes": 256,
+   "sourceHashDiffers": true,
+   "soljsonSha256": "c58b63408782a254767d1513bd20febfcda3e611a76932279d0ed507900cdc67",
+   "runtimeFile": "target_runtime.txt",
+   "creationFile": "target_creation.txt",
+   "runtimeBytes": 4028,
+   "creationBytes": 4824,
+   "runtimeSha256": "8c23ad7ffa893ed6444a9f28c870e1c81b75069bbf70c00fec5afd31682d2092",
+   "creationSha256": "391cab73303f2bc702dd7dbfe413f54a87db34eaf1a48f8c954f913e353424d8"
+  }
+ ]
+}
